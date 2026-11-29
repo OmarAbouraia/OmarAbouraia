@@ -1,6 +1,6 @@
 <h1><img src="https://www.emojiall.com/images/240/telegram/1f468-200d-1f4bb.gif" width="38"/> Hey! I'm Omar Abouraia.</h1> 
 
-<p>Welcome to my page! </br> I'm a <b>Junior Computer and Artificial Intelligence Engineering student</b> in the <b>International Credit Hours Engineering Program (ICHEP)</b> at <b>Ain Shams University</b>. Passionate about building hardware and software that solves real-world problems.</p>
+<p>Welcome to my page! </br> I'm a <b>Senior Computer and Artificial Intelligence Engineering student</b> in the <b>International Credit Hours Engineering Program (ICHEP)</b> at <b>Ain Shams University</b>. Passionate about building hardware and software that solves real-world problems.</p>
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=OmarAbouraia&label=Profile%20Views&color=007acc&style=flat" alt="OmarAbouraia" />
 </p>
@@ -46,40 +46,6 @@
   <img alt="HDFS" src="https://img.shields.io/badge/-HDFS-FF6600?style=flat-square" />
   <img alt="Huawei Cloud" src="https://img.shields.io/badge/-Huawei_Cloud-C7000B?style=flat-square&logo=huawei&logoColor=white" />
 </p>
-
-### 🚀 Key Projects
-<table>
-  <thead align="center">
-    <tr border: none;>
-      <td><b>🎁 Projects</b></td>
-      <td><b>🛠 Tech Stack</b></td>
-      <td><b>📌 Highlights</b></td>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>MIPS Processor</b></td>
-      <td>VHDL, Assembly</td>
-      <td>Designed and implemented a functional 32-bit MIPS processor with pipelining.</td>
-    </tr>
-    <tr>
-      <td><b>ER Task Manager</b></td>
-      <td>C++, Data Structures</td>
-      <td>Hospital management system using Fibonacci Heaps and Priority Queues.</td>
-    </tr>
-    <tr>
-      <td><b>Item Price Prediction</b></td>
-      <td>Python, ML</td>
-      <td>Achieved 4th place in Kaggle competition using Gradient Boosting and SVR.</td>
-    </tr>
-    <tr>
-      <td><b>Education Platform</b></td>
-      <td>JS, HTML/CSS</td>
-      <td>Integrated LMS, Teams, and Outlook for streamlined academic management.</td>
-    </tr>
-  </tbody>
-</table>
-
 
 
 ### 📍 Connect with me
